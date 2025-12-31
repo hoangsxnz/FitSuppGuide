@@ -1,0 +1,594 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		410D58002F05429700A68D74 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D57FF2F05429700A68D74 /* ContentView.swift */; };
+		410D58022F05429B00A68D74 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 410D58012F05429B00A68D74 /* Assets.xcassets */; };
+		410D58052F05429B00A68D74 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 410D58042F05429B00A68D74 /* Preview Assets.xcassets */; };
+		410D580F2F05429C00A68D74 /* FitSuppGuideTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D580E2F05429C00A68D74 /* FitSuppGuideTests.swift */; };
+		410D58192F05429C00A68D74 /* FitSuppGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D58182F05429C00A68D74 /* FitSuppGuideUITests.swift */; };
+		410D581B2F05429C00A68D74 /* FitSuppGuideUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D581A2F05429C00A68D74 /* FitSuppGuideUITestsLaunchTests.swift */; };
+		410D58282F05430A00A68D74 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D58272F05430A00A68D74 /* Models.swift */; };
+		410D582A2F05433900A68D74 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D58292F05433900A68D74 /* DataManager.swift */; };
+		410D582C2F05434E00A68D74 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D582B2F05434E00A68D74 /* Components.swift */; };
+		410D582E2F05436200A68D74 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410D582D2F05436200A68D74 /* Views.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		410D580B2F05429C00A68D74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 410D57F22F05429700A68D74 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 410D57F92F05429700A68D74;
+			remoteInfo = FitSuppGuide;
+		};
+		410D58152F05429C00A68D74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 410D57F22F05429700A68D74 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 410D57F92F05429700A68D74;
+			remoteInfo = FitSuppGuide;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		410D57FA2F05429700A68D74 /* FitSuppGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitSuppGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		410D57FF2F05429700A68D74 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		410D58012F05429B00A68D74 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		410D58042F05429B00A68D74 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		410D580A2F05429C00A68D74 /* FitSuppGuideTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitSuppGuideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		410D580E2F05429C00A68D74 /* FitSuppGuideTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitSuppGuideTests.swift; sourceTree = "<group>"; };
+		410D58142F05429C00A68D74 /* FitSuppGuideUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitSuppGuideUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		410D58182F05429C00A68D74 /* FitSuppGuideUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitSuppGuideUITests.swift; sourceTree = "<group>"; };
+		410D581A2F05429C00A68D74 /* FitSuppGuideUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitSuppGuideUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		410D58272F05430A00A68D74 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		410D58292F05433900A68D74 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		410D582B2F05434E00A68D74 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		410D582D2F05436200A68D74 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		410D57F72F05429700A68D74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58072F05429C00A68D74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58112F05429C00A68D74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		410D57F12F05429600A68D74 = {
+			isa = PBXGroup;
+			children = (
+				410D57FC2F05429700A68D74 /* FitSuppGuide */,
+				410D580D2F05429C00A68D74 /* FitSuppGuideTests */,
+				410D58172F05429C00A68D74 /* FitSuppGuideUITests */,
+				410D57FB2F05429700A68D74 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		410D57FB2F05429700A68D74 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				410D57FA2F05429700A68D74 /* FitSuppGuide.app */,
+				410D580A2F05429C00A68D74 /* FitSuppGuideTests.xctest */,
+				410D58142F05429C00A68D74 /* FitSuppGuideUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		410D57FC2F05429700A68D74 /* FitSuppGuide */ = {
+			isa = PBXGroup;
+			children = (
+				410D57FF2F05429700A68D74 /* ContentView.swift */,
+				410D58012F05429B00A68D74 /* Assets.xcassets */,
+				410D58032F05429B00A68D74 /* Preview Content */,
+				410D58272F05430A00A68D74 /* Models.swift */,
+				410D58292F05433900A68D74 /* DataManager.swift */,
+				410D582B2F05434E00A68D74 /* Components.swift */,
+				410D582D2F05436200A68D74 /* Views.swift */,
+			);
+			path = FitSuppGuide;
+			sourceTree = "<group>";
+		};
+		410D58032F05429B00A68D74 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				410D58042F05429B00A68D74 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		410D580D2F05429C00A68D74 /* FitSuppGuideTests */ = {
+			isa = PBXGroup;
+			children = (
+				410D580E2F05429C00A68D74 /* FitSuppGuideTests.swift */,
+			);
+			path = FitSuppGuideTests;
+			sourceTree = "<group>";
+		};
+		410D58172F05429C00A68D74 /* FitSuppGuideUITests */ = {
+			isa = PBXGroup;
+			children = (
+				410D58182F05429C00A68D74 /* FitSuppGuideUITests.swift */,
+				410D581A2F05429C00A68D74 /* FitSuppGuideUITestsLaunchTests.swift */,
+			);
+			path = FitSuppGuideUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		410D57F92F05429700A68D74 /* FitSuppGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 410D581E2F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuide" */;
+			buildPhases = (
+				410D57F62F05429700A68D74 /* Sources */,
+				410D57F72F05429700A68D74 /* Frameworks */,
+				410D57F82F05429700A68D74 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitSuppGuide;
+			productName = FitSuppGuide;
+			productReference = 410D57FA2F05429700A68D74 /* FitSuppGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+		410D58092F05429C00A68D74 /* FitSuppGuideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 410D58212F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuideTests" */;
+			buildPhases = (
+				410D58062F05429C00A68D74 /* Sources */,
+				410D58072F05429C00A68D74 /* Frameworks */,
+				410D58082F05429C00A68D74 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				410D580C2F05429C00A68D74 /* PBXTargetDependency */,
+			);
+			name = FitSuppGuideTests;
+			productName = FitSuppGuideTests;
+			productReference = 410D580A2F05429C00A68D74 /* FitSuppGuideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		410D58132F05429C00A68D74 /* FitSuppGuideUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 410D58242F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuideUITests" */;
+			buildPhases = (
+				410D58102F05429C00A68D74 /* Sources */,
+				410D58112F05429C00A68D74 /* Frameworks */,
+				410D58122F05429C00A68D74 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				410D58162F05429C00A68D74 /* PBXTargetDependency */,
+			);
+			name = FitSuppGuideUITests;
+			productName = FitSuppGuideUITests;
+			productReference = 410D58142F05429C00A68D74 /* FitSuppGuideUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		410D57F22F05429700A68D74 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					410D57F92F05429700A68D74 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					410D58092F05429C00A68D74 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 410D57F92F05429700A68D74;
+					};
+					410D58132F05429C00A68D74 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 410D57F92F05429700A68D74;
+					};
+				};
+			};
+			buildConfigurationList = 410D57F52F05429700A68D74 /* Build configuration list for PBXProject "FitSuppGuide" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 410D57F12F05429600A68D74;
+			productRefGroup = 410D57FB2F05429700A68D74 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				410D57F92F05429700A68D74 /* FitSuppGuide */,
+				410D58092F05429C00A68D74 /* FitSuppGuideTests */,
+				410D58132F05429C00A68D74 /* FitSuppGuideUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		410D57F82F05429700A68D74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				410D58052F05429B00A68D74 /* Preview Assets.xcassets in Resources */,
+				410D58022F05429B00A68D74 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58082F05429C00A68D74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58122F05429C00A68D74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		410D57F62F05429700A68D74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				410D58282F05430A00A68D74 /* Models.swift in Sources */,
+				410D582A2F05433900A68D74 /* DataManager.swift in Sources */,
+				410D582E2F05436200A68D74 /* Views.swift in Sources */,
+				410D582C2F05434E00A68D74 /* Components.swift in Sources */,
+				410D58002F05429700A68D74 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58062F05429C00A68D74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				410D580F2F05429C00A68D74 /* FitSuppGuideTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		410D58102F05429C00A68D74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				410D58192F05429C00A68D74 /* FitSuppGuideUITests.swift in Sources */,
+				410D581B2F05429C00A68D74 /* FitSuppGuideUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		410D580C2F05429C00A68D74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 410D57F92F05429700A68D74 /* FitSuppGuide */;
+			targetProxy = 410D580B2F05429C00A68D74 /* PBXContainerItemProxy */;
+		};
+		410D58162F05429C00A68D74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 410D57F92F05429700A68D74 /* FitSuppGuide */;
+			targetProxy = 410D58152F05429C00A68D74 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		410D581C2F05429C00A68D74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		410D581D2F05429C00A68D74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		410D581F2F05429C00A68D74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FitSuppGuide/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		410D58202F05429C00A68D74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FitSuppGuide/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		410D58222F05429C00A68D74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitSuppGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitSuppGuide";
+			};
+			name = Debug;
+		};
+		410D58232F05429C00A68D74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitSuppGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitSuppGuide";
+			};
+			name = Release;
+		};
+		410D58252F05429C00A68D74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FitSuppGuide;
+			};
+			name = Debug;
+		};
+		410D58262F05429C00A68D74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sonth1.FitSuppGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FitSuppGuide;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		410D57F52F05429700A68D74 /* Build configuration list for PBXProject "FitSuppGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				410D581C2F05429C00A68D74 /* Debug */,
+				410D581D2F05429C00A68D74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		410D581E2F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				410D581F2F05429C00A68D74 /* Debug */,
+				410D58202F05429C00A68D74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		410D58212F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				410D58222F05429C00A68D74 /* Debug */,
+				410D58232F05429C00A68D74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		410D58242F05429C00A68D74 /* Build configuration list for PBXNativeTarget "FitSuppGuideUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				410D58252F05429C00A68D74 /* Debug */,
+				410D58262F05429C00A68D74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 410D57F22F05429700A68D74 /* Project object */;
+}
